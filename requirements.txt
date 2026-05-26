@@ -1,0 +1,12 @@
+joblib>=1.5
+lime>=0.2.0.1
+matplotlib>=3.10
+mlxtend>=0.24
+numpy>=2.4
+pandas>=3.0
+plotly>=6.7
+pytest>=9.0
+scikit-learn>=1.8
+seaborn>=0.13
+shap>=0.51
+streamlit>=1.57
